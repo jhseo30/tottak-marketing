@@ -316,6 +316,11 @@ footer b{color:#9DA1AE;font-weight:600;}
   section{padding:36px 20px 6px;}
   .hero{padding:28px 20px 32px;}
 }
+/* 320~359px(구형 소형 폰)에서도 스탯 3칸이 한 줄에 들어가도록 */
+@media (max-width:359px){
+  .stats > div{padding-left:11px;}
+  .stats b{font-size:21px;}
+}
 </style>
 </head>
 <body>
@@ -331,8 +336,8 @@ footer b{color:#9DA1AE;font-weight:600;}
   <h1>직접 하자니 시간이 없고,<br>업체에 맡기자니 <span class="ul">월 50만 원 이상?!</span></h1>
   <p class="sub">장사하기도 바쁜데 마케팅까지 혼자 감당하실 건가요?<br>블로그 · 플레이스 · 당근 · 인스타, 비싼 돈 내지 말고 <strong>월 15만 원</strong>에 끝내세요.</p>
   <div class="stats">
-    <div><b>15만</b><span>월 이용료<br>(VAT 별도)</span></div>
-    <div><b>4</b><span>홍보에 꼭 필요한 대표 4대 채널 통합 관리</span></div>
+    <div><b>15만원</b><span>월 이용료<br>(VAT 별도)</span></div>
+    <div><b>4채널</b><span>홍보에 꼭 필요한 대표 4대 채널 통합 관리</span></div>
     <div><b>제작·세팅</b><span>제작 건수 무제한 · 채널 전담 세팅<br>순차 2~3일 내 발행</span></div>
   </div>
 </div>
