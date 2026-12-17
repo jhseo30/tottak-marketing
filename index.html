@@ -245,6 +245,20 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0;}
   font-size:13px;line-height:1.7;font-weight:700;color:#4A3C12;letter-spacing:-0.015em;
 }
 
+/* 대표 사진 · 현장 갤러리 (2026-12-18 시안) */
+.who-card{overflow:hidden;}
+.who-photo{margin:-22px -20px 20px;background:#E8E6E0;}
+.who-photo img{width:100%;height:auto;display:block;}
+.field{margin-top:26px;border-top:1px solid var(--line);padding-top:24px;}
+.field-head{display:flex;align-items:baseline;gap:8px;margin-bottom:9px;}
+.field h3{font-size:16px;font-weight:800;letter-spacing:-0.025em;color:var(--ink);}
+.field .desc{font-size:12.5px;line-height:1.75;color:var(--body);letter-spacing:-0.01em;}
+.field .desc b{color:var(--ink);font-weight:700;}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px;}
+.gal .item{display:block;background:var(--line-soft);border-radius:7px;overflow:hidden;line-height:0;}
+.gal img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;}
+.gal-note{margin-top:11px;font-size:11px;line-height:1.65;color:var(--muted);letter-spacing:-0.005em;}
+
 /* 프랜차이즈 */
 .fran{margin-top:4px;}
 .fran .item{
@@ -507,12 +521,13 @@ footer b{color:#9DA1AE;font-weight:600;}
   </div>
 </section>
 
-<section>
+<section id="sec06">
   <div class="sec-head">
     <span class="sec-no">6. 운영자 소개</span>
     <h2>사업을 진짜 볼 줄 아는 사람이 마케팅합니다.</h2>
   </div>
   <div class="who-card">
+    <figure class="who-photo"><img src="assets/profile_clean.jpg" alt="똑딱 마케팅 서준혁 대표" width="1079" height="719"></figure>
     <div class="who-top">
       <span class="name">서준혁</span>
       <span class="role">똑딱 마케팅 대표</span>
@@ -524,6 +539,34 @@ footer b{color:#9DA1AE;font-weight:600;}
       <li><b>로컬푸드 제품 제조·브랜딩</b> 경험</li>
     </ul>
     <div class="stance">데이터상의 숫자가 아니라, 손님이 실제로 늘었는지를 먼저 봅니다.</div>
+  </div>
+
+  <div class="field">
+    <div class="field-head">
+      <h3>직접 발로 뛴 소상공인 현장 컨설팅</h3>
+    </div>
+    <p class="desc">책상에서 만든 자료보다 <b>매장에서 직접 본 것</b>이 낫습니다. 식당·카페·공방·정육·수산·필라테스·미용실·꽃집까지, 상품과 진열, 손님 동선을 눈으로 확인하고 현장을 익혔습니다.</p>
+    <div class="gal">
+      <div class="item"><img src="assets/gallery/soup_restaurant.jpg" alt="식당 매장에서 메뉴 구성과 손님 동선을 함께 확인했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/plant_shop_owner.jpg" alt="식물 매장에서 채널 세팅과 사진 찍는 법을 상담했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/pilates_studio.jpg" alt="필라테스 스튜디오에서 수업 동선과 예약 문의를 확인했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/butcher_market.jpg" alt="시장 정육점에서 진열과 가격 표기를 살폈습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/tailor_shop.jpg" alt="수선 매장에서 작업 환경과 예약 방식을 확인했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/flower_shop.jpg" alt="꽃집에서 상품 진열과 시즌 상품 구성을 상담했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/salad_shop.jpg" alt="샐러드 매장에서 진열대와 재료 안내를 봤습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/hair_salon.jpg" alt="미용실에서 예약·시술 동선과 리뷰 관리를 점검했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/farm_visit.jpg" alt="농가에서 출하 상품과 포장 상태를 확인했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/kitchen_owner.jpg" alt="주방에서 조리 동선과 메뉴 준비 과정을 봤습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/counter_meeting.jpg" alt="매장 카운터에서 월 운영 안건을 정리했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/fish_market.jpg" alt="수산 매장에서 판매대 구성과 손님 동선을 봤습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/deli_counter.jpg" alt="델리 매장에서 판매대 진열과 라벨을 확인했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/workshop_owner.jpg" alt="제조 공방에서 상품 구성과 포장을 상담했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/social_office.jpg" alt="사무실에서 채널 운영 방식과 글감을 정리했습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/cafe_meeting.jpg" alt="카페에서 사진 촬영 방향과 글감을 잡았습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/office_kickoff.jpg" alt="첫 상담에서 진행 안건과 일정을 맞췄습니다." loading="lazy" width="440" height="587"></div>
+      <div class="item"><img src="assets/gallery/greenhouse_meeting.jpg" alt="화훼 농가 작업대에서 서류를 함께 검토했습니다." loading="lazy" width="440" height="587"></div>
+    </div>
+    <p class="gal-note">사진 속 사장님·직원의 얼굴과 매장을 알 수 있는 간판·메뉴판 글자는 초상권과 영업 정보 보호를 위해 흐리게 처리했습니다.</p>
   </div>
 </section>
 
