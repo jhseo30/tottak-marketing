@@ -309,6 +309,168 @@ footer{
   font-size:10.5px;color:#6F7481;line-height:1.8;
 }
 footer b{color:#9DA1AE;font-weight:600;}
+
+/* ───────────── 3. 도입 1개월 관리 전·후 예시 (2026-12-18 시안) ───────────── */
+.sample-bar{
+  display:flex;align-items:center;gap:10px;
+  background:#FFFDF4;border:1px solid var(--yellow-line);border-radius:10px;
+  padding:10px 13px;margin:0 0 24px;
+}
+.sample-chip{
+  flex:0 0 auto;font-size:10px;font-weight:800;letter-spacing:0.04em;line-height:1.3;
+  color:#231C05;background:var(--yellow);border-radius:4px;padding:3px 7px;
+}
+.sample-bar p{font-size:12px;line-height:1.55;color:#6A6250;letter-spacing:-0.01em;}
+.sample-bar p b{font-size:12.5px;font-weight:800;color:var(--ink);}
+.sample-bar p span{color:#8B8268;}
+
+.part-head{margin:0 0 11px;}
+.part-head .part-k{
+  display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:0.12em;line-height:1.3;
+  color:var(--yellow);background:var(--ink);border-radius:4px;padding:3px 7px 3px 8px;
+  margin-right:7px;vertical-align:2px;
+}
+.part-head h3{display:inline;font-size:16px;font-weight:800;letter-spacing:-0.025em;color:var(--ink);}
+.part-head p{margin-top:5px;font-size:11.5px;line-height:1.6;color:var(--muted);letter-spacing:-0.005em;}
+
+/* PART A — 4대 채널 요약 */
+.ba-list{display:flex;flex-direction:column;gap:9px;margin-bottom:30px;}
+.ba-ch{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 13px 12px;}
+.ba-ch-head{display:flex;align-items:center;gap:8px;margin-bottom:10px;}
+.ba-ch-head .ico{
+  flex:0 0 28px;width:28px;height:28px;border-radius:8px;background:var(--yellow-soft);
+  display:flex;align-items:center;justify-content:center;
+}
+.ba-ch-head .ico svg{width:15px;height:15px;stroke:#96700A;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.ba-ch-head h4{font-size:13.5px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);}
+.ba-flow{display:grid;grid-template-columns:1fr 14px 1.35fr;gap:0 4px;align-items:stretch;}
+.ba-box{border-radius:10px;padding:8px 10px 9px;}
+.ba-box.before{background:#F6F2E7;border:1px solid var(--line-soft);}
+.ba-box.after{background:#FFFBF0;border:1px solid var(--yellow-line);}
+.ba-pill{
+  display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:0.01em;line-height:1.35;
+  border-radius:4px;padding:2px 6px;margin-bottom:4px;
+}
+.ba-box.before .ba-pill,.det-pane.before .ba-pill{background:#E9E4D5;color:#6F6752;}
+.ba-box.after .ba-pill,.det-pane.after .ba-pill{background:var(--ink);color:var(--yellow);}
+.ba-box p{font-size:12px;line-height:1.62;color:var(--body);letter-spacing:-0.015em;}
+.ba-box.before p{color:#7B7462;}
+.ba-box.after p{color:#2A2A24;}
+.ba-box.after b{color:var(--ink);font-weight:800;background:linear-gradient(transparent 62%, var(--yellow-soft) 62%);}
+.ba-arrow{display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:13px;font-weight:800;line-height:1;}
+
+/* PART B — 세팅 디테일 */
+.det-list{display:flex;flex-direction:column;gap:11px;}
+.det{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 13px 13px;}
+.det-head{display:flex;align-items:flex-start;gap:9px;margin-bottom:10px;}
+.det-num{
+  flex:0 0 24px;height:24px;border-radius:50%;background:var(--yellow-soft);color:#8A6400;
+  font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;
+  letter-spacing:0;margin-top:1px;
+}
+.det-head h4{font-size:14px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1.45;}
+.det-head .sub{font-size:11.5px;line-height:1.55;color:var(--muted);letter-spacing:-0.005em;}
+.det-cols{display:grid;grid-template-columns:1fr 14px 1fr;gap:0 4px;align-items:stretch;}
+.det-pane{border-radius:10px;padding:9px 9px 8px;display:flex;flex-direction:column;}
+.det-pane .ba-pill{align-self:flex-start;}
+.det-pane.before{background:#F6F2E7;border:1px solid var(--line-soft);}
+.det-pane.after{background:#FFFBF0;border:1px solid var(--yellow-line);}
+.det-arrow{display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:13px;font-weight:800;line-height:1;}
+.det-cap{
+  margin-top:auto;padding-top:7px;border-top:1px solid var(--line-soft);
+  font-size:11px;line-height:1.55;font-weight:700;letter-spacing:-0.015em;color:var(--ink);
+}
+.det-pane.before .det-cap{color:#746B54;font-weight:600;}
+.det-pane.after .det-cap{color:var(--ink);}
+
+.mock{min-height:88px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2px 0;}
+.mock.stack{align-items:stretch;}
+
+/* 1) 프로필 사진 */
+.avatar-before{
+  width:70px;height:70px;border-radius:50%;overflow:hidden;flex:0 0 auto;
+  background:repeating-linear-gradient(180deg, rgba(120,108,80,.13) 0 3px, rgba(120,108,80,0) 3px 7px),
+             linear-gradient(135deg,#DDD5BF,#C6BCA1);
+  border:1px solid #C5BBA0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;color:#6B6250;
+}
+.avatar-before span{font-size:10.5px;font-weight:800;letter-spacing:-0.01em;filter:blur(.5px);opacity:.8;}
+.avatar-before small{font-size:6.5px;letter-spacing:0.16em;font-weight:700;filter:blur(.5px);opacity:.8;margin-top:1px;}
+.avatar-after{
+  width:74px;height:74px;border-radius:50%;overflow:hidden;flex:0 0 auto;
+  background:linear-gradient(150deg,#2E364C 0%,#1B2130 72%);
+  border:2px solid var(--yellow);box-shadow:0 0 0 2px #FFF4CE;
+  display:flex;align-items:center;justify-content:center;
+}
+.avatar-after svg{width:62px;height:62px;display:block;}
+
+/* 2) 프로필 이름 */
+.ig-name{font-size:12px;font-weight:800;letter-spacing:-0.02em;line-height:1.55;color:var(--ink);}
+.det-pane.before .ig-name{color:#6F6752;font-weight:700;}
+.ig-name b{font-weight:800;color:var(--ink);background:linear-gradient(transparent 60%, #FFE7A3 60%);}
+.kw-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;}
+.kw-chips span{
+  font-size:9px;font-weight:700;line-height:1.4;color:#7A5A00;
+  background:var(--yellow-soft);border:1px solid var(--yellow-line);border-radius:100px;padding:1px 6px;
+}
+
+/* 3) 소개 첫 줄 */
+.bio-list{list-style:none;width:100%;}
+.bio-list li{
+  font-size:11.5px;line-height:1.68;color:#7B7462;letter-spacing:-0.015em;
+  padding-left:9px;position:relative;
+}
+.bio-list li::before{content:'';position:absolute;left:1px;top:8px;width:3px;height:3px;border-radius:50%;background:#B4AA90;}
+.bio-list.after-bio li{color:var(--body);}
+.bio-list.after-bio li::before{background:var(--yellow);}
+.bio-list.after-bio li.first{color:var(--ink);font-weight:800;background:linear-gradient(transparent 62%, #FFE7A3 62%);}
+
+/* 4) 체험·상담 동선 */
+.ig-link{
+  font-size:11.5px;font-weight:700;color:#8A6400;text-decoration:underline;
+  text-underline-offset:2px;letter-spacing:-0.01em;line-height:1.5;
+}
+.ig-cta{
+  display:flex;align-items:flex-start;gap:4px;width:100%;
+  font-size:11.5px;font-weight:700;line-height:1.55;color:var(--ink);letter-spacing:-0.015em;
+  margin-bottom:4px;
+}
+.ig-cta .pin{flex:0 0 12px;width:12px;height:12px;margin-top:3px;stroke:#B8860B;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;}
+.ig-cta b{font-weight:800;background:linear-gradient(transparent 62%, #FFE7A3 62%);}
+
+/* 5) 하이라이트 커버 */
+.hl-row{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:100%;}
+.hl-item{display:flex;flex-direction:column;align-items:center;gap:4px;}
+.hl-circle{
+  width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  text-align:center;font-size:9px;font-weight:800;line-height:1.3;letter-spacing:-0.02em;flex:0 0 auto;
+}
+.hl-circle.b1{width:38px;height:38px;background:#FFFFFF;border:1.5px dashed #C8C0AA;color:#9A917B;font-size:19px;font-weight:500;}
+.hl-circle.b2{width:42px;height:42px;background:linear-gradient(140deg,#EFE2BF 0%,#D8C28E 48%,#BFA56B 100%);color:#6F5E33;font-size:7.5px;}
+.hl-circle.b3{width:40px;height:40px;background:#F5B301;color:#4A3A00;font-size:7.5px;letter-spacing:-0.03em;}
+.hl-circle.b4{width:36px;height:36px;background:linear-gradient(180deg,#F8E7C0,#EBC97D);border:1px solid #DFC17A;color:#6F5A24;font-size:7px;}
+.hl-title{font-size:9.5px;font-weight:700;line-height:1.35;color:#8A826C;text-align:center;letter-spacing:-0.02em;}
+.hl-circle.a{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2C3448 0%,#1B2130 70%);
+  border:1.5px solid var(--yellow);color:#FFFDF6;font-size:9px;
+}
+.hl-title.a{color:var(--ink);font-weight:800;}
+
+.sample-note{
+  margin-top:14px;font-size:11px;line-height:1.68;color:var(--muted);letter-spacing:-0.005em;
+  padding-left:11px;position:relative;
+}
+.sample-note::before{content:'※';position:absolute;left:0;top:0;}
+
+@media (max-width:430px){
+  .sample-bar{padding:9px 11px;gap:8px;}
+  .ba-flow{grid-template-columns:1fr;gap:5px;}
+  .ba-flow .ba-arrow{height:12px;transform:rotate(90deg);}
+  .det-cols{grid-template-columns:1fr;gap:5px;}
+  .det-cols .det-arrow{height:12px;transform:rotate(90deg);}
+  .mock{min-height:80px;}
+}
 @media (max-width:430px){
   .brandbar{padding:12px 18px;gap:10px;}
   .brandbar .mark{white-space:nowrap;font-size:14px;}
@@ -417,9 +579,263 @@ footer b{color:#9DA1AE;font-weight:600;}
   </div>
 </section>
 
+<section id="sec03">
+  <div class="sec-head">
+    <span class="sec-no">3. 도입 1개월 관리 전·후 예시</span>
+    <h2>1개월이면, 채널이<br>이렇게 달라집니다.</h2>
+    <p class="lead">실제 컨설팅에서 진행한 채널 세팅 구조를 가상의 매장에 대입해, <b>도입 전</b>과 <b>1개월 관리 후</b>를 나란히 정리했습니다. 화려한 숫자보다, 어디를 어떻게 손봤는지를 먼저 봐 주세요.</p>
+  </div>
+
+  <div class="sample-bar">
+    <span class="sample-chip">샘플 예시</span>
+    <p><b>A필라테스</b> <span>(신도시 오픈 6개월 차 · 도입 1개월 기준)</span></p>
+  </div>
+
+  <div class="part-head">
+    <span class="part-k">PART A</span>
+    <h3>4대 채널 1개월 변화 요약</h3>
+    <p>도입 전(Before) → 1개월 관리 후(After)</p>
+  </div>
+
+  <div class="ba-list">
+    <div class="ba-ch">
+      <div class="ba-ch-head">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+        <h4>네이버 플레이스</h4>
+      </div>
+      <div class="ba-flow">
+        <div class="ba-box before">
+          <span class="ba-pill">관리 전</span>
+          <p>기본 정보만 등록 · 소식 없음</p>
+        </div>
+        <span class="ba-arrow" aria-hidden="true">→</span>
+        <div class="ba-box after">
+          <span class="ba-pill">관리 후</span>
+          <p>대표 키워드 정비 · 주간 소식/쿠폰 발행으로 <b>지역 검색 1페이지 노출 개선</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ba-ch">
+      <div class="ba-ch-head">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+        <h4>네이버 블로그</h4>
+      </div>
+      <div class="ba-flow">
+        <div class="ba-box before">
+          <span class="ba-pill">관리 전</span>
+          <p>최근 글 없음</p>
+        </div>
+        <span class="ba-arrow" aria-hidden="true">→</span>
+        <div class="ba-box after">
+          <span class="ba-pill">관리 후</span>
+          <p>지역 + 수업 · 체형교정 <b>검색 유입형 포스팅 누적 발행</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ba-ch">
+      <div class="ba-ch-head">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4z"/><path d="M8 11h8"/></svg></span>
+        <h4>당근마켓</h4>
+      </div>
+      <div class="ba-flow">
+        <div class="ba-box before">
+          <span class="ba-pill">관리 전</span>
+          <p>미운영 · 방치</p>
+        </div>
+        <span class="ba-arrow" aria-hidden="true">→</span>
+        <div class="ba-box after">
+          <span class="ba-pill">관리 후</span>
+          <p>동네 단골소식 정기 발행 및 <b>체험 쿠폰 연동</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ba-ch">
+      <div class="ba-ch-head">
+        <span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.4"/><circle cx="16.6" cy="7.4" r="0.9"/></svg></span>
+        <h4>인스타그램</h4>
+      </div>
+      <div class="ba-flow">
+        <div class="ba-box before">
+          <span class="ba-pill">관리 전</span>
+          <p>통일감 없는 프로필 · 하이라이트</p>
+        </div>
+        <span class="ba-arrow" aria-hidden="true">→</span>
+        <div class="ba-box after">
+          <span class="ba-pill">관리 후</span>
+          <p><b>채널 세팅 완료</b> + 정기 피드 · 릴스 가동</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="part-head">
+    <span class="part-k">PART B</span>
+    <h3>채널 세팅 디테일 Before → After</h3>
+    <p>인스타그램 프로필 세팅, 다섯 부분을 이렇게 손봤습니다.</p>
+  </div>
+
+  <div class="det-list">
+    <div class="det">
+      <div class="det-head">
+        <span class="det-num">01</span>
+        <div><h4>프로필 사진</h4><p class="sub">처음 방문한 고객이 보는 대표 이미지</p></div>
+      </div>
+      <div class="det-cols">
+        <div class="det-pane before">
+          <span class="ba-pill">관리 전</span>
+          <div class="mock">
+            <div class="avatar-before"><span>A필라테스</span><small>PILATES</small></div>
+          </div>
+          <p class="det-cap">흐릿한 간판 로고 사진</p>
+        </div>
+        <span class="det-arrow" aria-hidden="true">→</span>
+        <div class="det-pane after">
+          <span class="ba-pill">관리 후</span>
+          <div class="mock">
+            <div class="avatar-after">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M18 78 H82" stroke="#F5B301" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+                <circle cx="24" cy="58" r="5.5" fill="#FFFDF6"/>
+                <path d="M30 61 C38 65 46 67 54 67" fill="none" stroke="#FFFDF6" stroke-width="5.5" stroke-linecap="round"/>
+                <path d="M54 67 C62 70 70 71 80 71" fill="none" stroke="#FFFDF6" stroke-width="5.5" stroke-linecap="round"/>
+                <path d="M54 67 C58 55 61 43 63 31" fill="none" stroke="#FFFDF6" stroke-width="5.5" stroke-linecap="round"/>
+                <path d="M35 60 C42 54 48 47 53 41" fill="none" stroke="#F5B301" stroke-width="3.8" stroke-linecap="round"/>
+                <circle cx="63" cy="29" r="3.2" fill="#F5B301"/>
+              </svg>
+            </div>
+          </div>
+          <p class="det-cap">업종과 분위기가 한눈에 보이는 대표 사진</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="det">
+      <div class="det-head">
+        <span class="det-num">02</span>
+        <div><h4>프로필 이름</h4><p class="sub">지역명과 수업명이 첫 화면에 보이도록</p></div>
+      </div>
+      <div class="det-cols">
+        <div class="det-pane before">
+          <span class="ba-pill">관리 전</span>
+          <div class="mock stack">
+            <div class="ig-name">A필라테스</div>
+          </div>
+          <p class="det-cap">단순 매장 이름</p>
+        </div>
+        <span class="det-arrow" aria-hidden="true">→</span>
+        <div class="det-pane after">
+          <span class="ba-pill">관리 후</span>
+          <div class="mock stack">
+            <div class="ig-name"><b>OO시</b> A필라테스 <b>개인레슨</b> | 체형교정·통증케어</div>
+            <div class="kw-chips"><span>OO시</span><span>개인레슨</span><span>체형교정</span></div>
+          </div>
+          <p class="det-cap">‘지역명 + 핵심 수업명’을 이름에 배치</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="det">
+      <div class="det-head">
+        <span class="det-num">03</span>
+        <div><h4>소개 첫 줄</h4><p class="sub">원장 경력과 수업 구성을 한눈에</p></div>
+      </div>
+      <div class="det-cols">
+        <div class="det-pane before">
+          <span class="ba-pill">관리 전</span>
+          <div class="mock stack">
+            <ul class="bio-list">
+              <li>원장 직접 지도</li>
+              <li>기구 필라테스</li>
+              <li>1:1 개인레슨 · 그룹 수업</li>
+              <li>운영시간 안내</li>
+            </ul>
+          </div>
+          <p class="det-cap">경력·수업을 나열식으로 안내</p>
+        </div>
+        <span class="det-arrow" aria-hidden="true">→</span>
+        <div class="det-pane after">
+          <span class="ba-pill">관리 후</span>
+          <div class="mock stack">
+            <ul class="bio-list after-bio">
+              <li class="first">경력 12년 · 협회 인증 원장 직강</li>
+              <li>체형분석 기반 맞춤 수업</li>
+              <li>1:1 개인 · 4:4 그룹 · 주차 가능</li>
+            </ul>
+          </div>
+          <p class="det-cap">원장 경력·직강을 첫 줄에 배치</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="det">
+      <div class="det-head">
+        <span class="det-num">04</span>
+        <div><h4>체험·상담 동선</h4><p class="sub">주차 가능 여부와 문의 방법을 소개란에 추가</p></div>
+      </div>
+      <div class="det-cols">
+        <div class="det-pane before">
+          <span class="ba-pill">관리 전</span>
+          <div class="mock stack">
+            <div class="ig-link">a-pilates.kr/trial</div>
+          </div>
+          <p class="det-cap">링크만 단독 노출</p>
+        </div>
+        <span class="det-arrow" aria-hidden="true">→</span>
+        <div class="det-pane after">
+          <span class="ba-pill">관리 후</span>
+          <div class="mock stack">
+            <p class="ig-cta"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>OO시역 도보 5분 <b>(주차 가능)</b> | 체험·상담 DM &amp; 링크</span></p>
+            <div class="ig-link">a-pilates.kr/trial</div>
+          </div>
+          <p class="det-cap">위치·주차·DM·예약 링크를 한눈에</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="det">
+      <div class="det-head">
+        <span class="det-num">05</span>
+        <div><h4>하이라이트 커버</h4><p class="sub">찾기 쉽도록 커버와 메뉴를 정리</p></div>
+      </div>
+      <div class="det-cols">
+        <div class="det-pane before">
+          <span class="ba-pill">관리 전</span>
+          <div class="mock">
+            <div class="hl-row">
+              <div class="hl-item"><span class="hl-circle b1">+</span><span class="hl-title">New</span></div>
+              <div class="hl-item"><span class="hl-circle b2">체험분석<br>도입</span><span class="hl-title">체험분석기 도입</span></div>
+              <div class="hl-item"><span class="hl-circle b3">a_pilates</span><span class="hl-title">a_pilates</span></div>
+              <div class="hl-item"><span class="hl-circle b4">A필라테스</span><span class="hl-title">A필라테스</span></div>
+            </div>
+          </div>
+          <p class="det-cap">제각각인 썸네일과 메뉴 이름</p>
+        </div>
+        <span class="det-arrow" aria-hidden="true">→</span>
+        <div class="det-pane after">
+          <span class="ba-pill">관리 후</span>
+          <div class="mock">
+            <div class="hl-row">
+              <div class="hl-item"><span class="hl-circle a">개인<br>레슨</span><span class="hl-title a">개인레슨</span></div>
+              <div class="hl-item"><span class="hl-circle a">12월<br>이벤트</span><span class="hl-title a">이벤트</span></div>
+              <div class="hl-item"><span class="hl-circle a">예약<br>리뷰</span><span class="hl-title a">예약</span></div>
+              <div class="hl-item"><span class="hl-circle a">오시는<br>길</span><span class="hl-title a">위치</span></div>
+            </div>
+          </div>
+          <p class="det-cap">브랜드 톤에 맞춘 커버와 메뉴 통일</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="sample-note">실제 컨설팅·세팅 구조를 바탕으로 구성한 예시 화면입니다. 매장명과 소개 문구는 가상의 샘플입니다.</p>
+</section>
+
 <section>
   <div class="sec-head">
-    <span class="sec-no">3. 진행 방식</span>
+    <span class="sec-no">4. 진행 방식</span>
     <h2>사장님이 하실 일은,<br>사진 보내는 것뿐입니다.</h2>
   </div>
   <div class="steps">
@@ -449,7 +865,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 
 <section>
   <div class="sec-head">
-    <span class="sec-no">4. 타 업체 비교</span>
+    <span class="sec-no">5. 타 업체 비교</span>
     <h2>같은 네 채널,<br>다른 견적.</h2>
   </div>
   <div class="tablewrap">
@@ -505,7 +921,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 
 <section>
   <div class="sec-head">
-    <span class="sec-no">5. 요금 안내</span>
+    <span class="sec-no">6. 요금 안내</span>
     <h2>월 15만 원, 4채널.</h2>
   </div>
   <div class="price">
@@ -530,7 +946,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 
 <section id="sec06">
   <div class="sec-head">
-    <span class="sec-no">6. 운영자 소개</span>
+    <span class="sec-no">7. 운영자 소개</span>
     <h2>사업을 진짜 볼 줄 아는 사람이 마케팅합니다.</h2>
   </div>
   <div class="who-card">
@@ -579,7 +995,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 
 <section>
   <div class="sec-head">
-    <span class="sec-no">7. 단체 계약 안내</span>
+    <span class="sec-no">8. 단체 계약 안내</span>
     <h2>가맹점이 여러 곳이어도,<br>문제 없습니다.</h2>
     <p class="lead">프랜차이즈 본사와 상인회를 위한 단체 계약 진행도 합니다.</p>
   </div>
@@ -605,7 +1021,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 
 <section>
   <div class="sec-head">
-    <span class="sec-no">8. 자주 묻는 질문</span>
+    <span class="sec-no">9. 자주 묻는 질문</span>
     <h2>자주 묻는 것들.</h2>
   </div>
   <div class="faq">
