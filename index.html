@@ -138,6 +138,9 @@ section.band-dark h2{color:#FFFDF6;}
 section.band-dark .lead{color:#C6CAD4;}
 section.band-dark .lead b{color:#FFFDF6;}
 .sec-head{margin-bottom:24px;}
+/* 5번 비교 섹션 — 굵은 제목 없이 라벨 바로 아래 비교표 (2026-12-21) */
+.sec-head.sec-head-bare{margin-bottom:14px;}
+.sec-head.sec-head-bare .sec-no{margin-bottom:0;}
 .sec-no{
   display:block;font-size:10.5px;font-weight:800;letter-spacing:0.2em;
   color:var(--accent);margin-bottom:12px;
@@ -610,6 +613,109 @@ footer b{color:#9DA1AE;font-weight:600;}
 }
 .sample-note::before{content:'※';position:absolute;left:0;top:0;}
 
+/* ───────────── 히어로 직후 — 맡기기 전 / 맡긴 후 네이버 검색 이미지화 (2026-12-21) ───────────── */
+section.heroba{
+  background:var(--stone);padding:44px 30px 40px;border-top:1px solid #D9D0BC;
+}
+.heroba-label{
+  font-size:10.5px;font-weight:800;letter-spacing:0.08em;line-height:1.5;
+  color:var(--accent);margin-bottom:14px;
+}
+.hb-stack{display:flex;flex-direction:column;}
+.hb-card{border-radius:16px;padding:16px 16px 15px;position:relative;}
+.hb-before{
+  background:var(--before-bg);border:1px solid var(--before-line);
+  box-shadow:0 2px 8px rgba(27,33,48,0.04);
+}
+.hb-after{
+  background:var(--green-tint);border:2px solid var(--green);
+  box-shadow:0 12px 28px rgba(20,83,61,0.16), 0 0 0 4px rgba(20,83,61,0.06);
+}
+.hb-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:11px;}
+.hb-pill{
+  display:inline-flex;align-items:center;gap:6px;border-radius:100px;
+  font-size:11.5px;font-weight:800;letter-spacing:-0.01em;line-height:1.4;padding:4px 12px;
+}
+.hb-before .hb-pill{color:#77756F;background:#E8E6E1;border:1px solid #D7D4CC;}
+.hb-after .hb-pill{color:#FFFFFF;background:var(--green);border:1px solid var(--green);}
+.hb-pill .dot{flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.65;}
+.hb-search{
+  display:flex;align-items:center;gap:8px;border-radius:100px;padding:8px 8px 8px 13px;
+}
+.hb-search .mag{flex:0 0 16px;width:16px;height:16px;fill:none;stroke-width:2.1;stroke-linecap:round;}
+.hb-search .q{font-size:14px;font-weight:700;letter-spacing:-0.01em;line-height:1.5;white-space:nowrap;}
+.hb-search .sbtn{
+  margin-left:auto;flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:-0.01em;
+  line-height:1.4;border-radius:100px;padding:4px 11px 4px 12px;
+}
+.hb-before .hb-search{background:#FBFBFA;border:1.5px solid #D8D5CD;}
+.hb-before .hb-search .mag{stroke:#A4A199;}
+.hb-before .hb-search .q{color:#8A8882;}
+.hb-before .hb-search .sbtn{background:#E4E1DA;color:#8B8983;}
+.hb-after .hb-search{background:#FFFFFF;border:1.5px solid var(--green);box-shadow:0 2px 0 rgba(20,83,61,0.12);}
+.hb-after .hb-search .mag{stroke:var(--green);}
+.hb-after .hb-search .q{color:var(--ink);}
+.hb-after .hb-search .sbtn{background:var(--green);color:#FFFFFF;}
+/* 맡기기 전 — 바랜 결과 1줄 + 점선 빈 칸 */
+.hb-old{
+  margin-top:10px;background:#EDEBE6;border:1px solid #E0DDD5;border-radius:10px;padding:10px 12px;
+}
+.hb-old-row{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#8F8C84;letter-spacing:-0.01em;line-height:1.5;}
+.hb-old-row .dot{flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:#C7C3B9;}
+.hb-old-sub{margin-top:2px;padding-left:14px;font-size:11px;font-weight:500;color:#A3A099;line-height:1.55;letter-spacing:-0.005em;}
+.hb-empty{margin-top:9px;display:flex;flex-direction:column;gap:6px;}
+.hb-empty span{
+  display:flex;align-items:center;gap:8px;border:1.3px dashed #CFCBC1;border-radius:9px;
+  padding:8px 11px;background:rgba(255,255,255,0.45);
+  font-size:11.5px;font-weight:600;color:#9A978F;letter-spacing:-0.01em;line-height:1.4;
+}
+.hb-empty span::before{content:'';flex:0 0 42px;width:42px;height:6px;border-radius:3px;background:#DCD9D1;}
+.hb-foot{margin-top:11px;text-align:center;font-size:13px;font-weight:700;color:#8E8B84;letter-spacing:-0.02em;line-height:1.5;}
+/* 가운데 연결 배지 */
+.hb-conn{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 0;}
+.hb-conn::before,.hb-conn::after{content:'';flex:1 1 20px;height:1px;background:#C9BFA9;}
+.hb-conn::before{background:linear-gradient(90deg, rgba(201,191,169,0), #C9BFA9);}
+.hb-conn::after{background:linear-gradient(90deg, #C9BFA9, rgba(201,191,169,0));}
+.hb-conn-badge{
+  display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;white-space:nowrap;
+  background:var(--green);color:#FFFFFF;border-radius:100px;padding:5px 14px 5px 6px;
+  font-size:12px;font-weight:800;letter-spacing:-0.01em;line-height:1.4;
+  box-shadow:0 4px 12px rgba(20,83,61,0.25);
+}
+.hb-conn-arrow{
+  display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+  background:rgba(255,255,255,0.18);
+}
+.hb-conn-arrow svg{width:13px;height:13px;fill:none;stroke:#FFFFFF;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;}
+/* 맡긴 후 — 쌓인 결과 5줄 */
+.hb-results{margin-top:10px;display:flex;flex-direction:column;gap:6px;}
+.hb-res{
+  display:flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #CDE3D8;
+  border-radius:10px;padding:9px 10px;box-shadow:0 2px 6px rgba(20,83,61,0.06);
+}
+.hb-tag{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:54px;
+  font-size:10.5px;font-weight:800;letter-spacing:-0.01em;line-height:1.35;color:#FFFFFF;
+  border-radius:6px;padding:3px 8px;white-space:nowrap;
+}
+.hb-tag-blog{background:#03A04A;}
+.hb-tag-place{background:#0E7C66;}
+.hb-tag-carrot{background:#F26A1B;}
+.hb-tag-insta{background:#C13584;}
+.hb-desc{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;line-height:1.45;color:#1F2A26;letter-spacing:-0.015em;}
+.hb-ok{
+  flex:0 0 18px;width:18px;height:18px;border-radius:50%;background:var(--green);
+  display:flex;align-items:center;justify-content:center;
+}
+.hb-ok svg{width:11px;height:11px;fill:none;stroke:#FFFFFF;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;}
+.hb-res.plus{border:1.3px dashed #D8BE6C;background:#FFFDF4;box-shadow:none;}
+.hb-res.plus .hb-tag{background:var(--yellow-soft);border:1px solid #E3CB80;color:#7A5A00;padding:2px 8px;}
+.hb-res.plus .hb-desc{font-weight:600;color:#4E4A3C;}
+.hb-after-foot{
+  margin-top:12px;text-align:center;font-size:14px;font-weight:800;letter-spacing:-0.025em;line-height:1.5;color:var(--green);
+}
+.hb-after-foot span{background:linear-gradient(transparent 62%, #CDE8DB 62%);padding:0 2px;}
+
 @media (max-width:430px){
   section.band-stone, section.band-dark{padding-left:20px;padding-right:20px;}
   section.band-stone{padding-top:38px;padding-bottom:28px;}
@@ -639,6 +745,15 @@ footer b{color:#9DA1AE;font-weight:600;}
   .search-demo{padding:12px 12px 11px;}
   .result-chips{display:grid;grid-template-columns:1fr 1fr;gap:6px;}
   .result-chip{justify-content:center;}
+  section.heroba{padding:36px 20px 32px;}
+  .heroba-label{margin-bottom:11px;letter-spacing:0.04em;}
+  .hb-card{padding:14px 13px 13px;}
+  .hb-search{padding:7px 7px 7px 12px;}
+  .hb-search .q{font-size:13.5px;}
+  .hb-res{padding:8px 8px;gap:6px;}
+  .hb-tag{min-width:50px;font-size:10px;padding:3px 6px;}
+  .hb-desc{font-size:12px;}
+  .hb-after-foot{font-size:13px;}
 }
 @media (max-width:430px){
   .brandbar{padding:12px 18px;gap:10px;}
@@ -675,6 +790,83 @@ footer b{color:#9DA1AE;font-weight:600;}
     <div><b>제작·세팅</b><span>스탠다드 순차 무제한 · 전담 세팅<br>영업일 2~3일 내 발행</span></div>
   </div>
 </div>
+
+<!-- 히어로 직후 — 맡기기 전 / 맡긴 후 네이버 검색 이미지화 (2026-12-21) -->
+<section class="heroba" aria-label="맡기기 전과 맡긴 후 네이버 검색 이미지 비교">
+  <p class="heroba-label">한눈에 보기 · 네이버 ‘OO시 필라테스’ 검색 예시</p>
+  <div class="hb-stack">
+
+    <!-- 맡기기 전 -->
+    <div class="hb-card hb-before">
+      <div class="hb-top">
+        <span class="hb-pill"><span class="dot"></span>맡기기 전</span>
+      </div>
+      <div class="hb-search">
+        <svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span class="q">OO시 필라테스</span>
+        <span class="sbtn">검색</span>
+      </div>
+      <div class="hb-old">
+        <p class="hb-old-row"><span class="dot"></span>매장 기본 정보만 있음</p>
+        <p class="hb-old-sub">최신 글 · 사진 없음</p>
+      </div>
+      <div class="hb-empty">
+        <span>비어 있음</span>
+        <span>비어 있음</span>
+        <span>경쟁사 글만 노출</span>
+      </div>
+      <p class="hb-foot">검색해도 내 매장이 눈에 띄지 않아요</p>
+    </div>
+
+    <!-- 가운데 연결 배지 -->
+    <div class="hb-conn">
+      <span class="hb-conn-badge">
+        <span class="hb-conn-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14"/><path d="M6 12l6 6 6-6"/></svg></span>
+        똑딱마케팅 세팅 후
+      </span>
+    </div>
+
+    <!-- 맡긴 후 -->
+    <div class="hb-card hb-after">
+      <div class="hb-top">
+        <span class="hb-pill"><span class="dot"></span>똑딱마케팅에 맡긴 후</span>
+      </div>
+      <div class="hb-search">
+        <svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span class="q">OO시 필라테스</span>
+        <span class="sbtn">검색</span>
+      </div>
+      <div class="hb-results">
+        <div class="hb-res">
+          <span class="hb-tag hb-tag-blog">블로그</span>
+          <span class="hb-desc">‘OO시 필라테스’ 후기 · 정보 글 노출</span>
+          <span class="hb-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
+        <div class="hb-res">
+          <span class="hb-tag hb-tag-place">플레이스</span>
+          <span class="hb-desc">대표사진 · 가격 · 영업정보 완비</span>
+          <span class="hb-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
+        <div class="hb-res">
+          <span class="hb-tag hb-tag-carrot">당근</span>
+          <span class="hb-desc">우리 동네 소식 · 첫 방문 혜택</span>
+          <span class="hb-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
+        <div class="hb-res">
+          <span class="hb-tag hb-tag-insta">인스타</span>
+          <span class="hb-desc">매장 분위기 · 짧은 영상 연결</span>
+          <span class="hb-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
+        <div class="hb-res plus">
+          <span class="hb-tag">+ 3개월 약정</span>
+          <span class="hb-desc">네이버 톡톡 · 카페 · 원페이지 홈피</span>
+          <span class="hb-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
+      </div>
+      <p class="hb-after-foot"><span>검색할 때마다 내 매장이 뜨는 글과 정보가 여기저기!</span></p>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="sec-head">
@@ -1054,9 +1246,8 @@ footer b{color:#9DA1AE;font-weight:600;}
 </section>
 
 <section>
-  <div class="sec-head">
+  <div class="sec-head sec-head-bare">
     <span class="sec-no">5. 타 업체 비교</span>
-    <h2>같은 네 채널,<br>다른 견적.</h2>
   </div>
   <div class="tablewrap">
     <table>
