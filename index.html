@@ -101,9 +101,21 @@ img{display:block;max-width:100%;}
 }
 .hero h1 .ul{color:var(--yellow);}
 .hero .sub{
-  margin-top:16px;font-size:13.5px;line-height:1.78;color:#B9BCC7;font-weight:400;
+  margin-top:13px;font-size:13.5px;line-height:1.78;color:#B9BCC7;font-weight:400;
 }
 .hero .sub strong{color:#EFEDE6;font-weight:600;}
+/* 핵심 메시지 — H1 바로 아래, 검색하면 내 매장이 뜨는 글과 정보가 늘어나도록 (2026-12-21) */
+.hero .key-msg{
+  margin-top:18px;display:flex;align-items:flex-start;gap:9px;
+  background:rgba(245,196,56,0.11);border:1px solid rgba(245,196,56,0.46);
+  border-left:3px solid #F5C438;border-radius:11px;padding:12px 14px 12px 12px;
+  font-size:15px;line-height:1.58;font-weight:800;letter-spacing:-0.025em;color:#FFFDF6;
+}
+.hero .key-msg .mag{
+  flex:0 0 18px;width:18px;height:18px;margin-top:3px;
+  stroke:#F5C438;fill:none;stroke-width:2.1;stroke-linecap:round;
+}
+.hero .key-msg .hl{color:#F5C438;}
 .stats{
   display:flex;margin-top:30px;border-top:1px solid #3A3F4D;padding-top:20px;
 }
@@ -171,6 +183,41 @@ h2{
 }
 .note-card h3{font-size:13px;font-weight:800;color:#6B4E00;margin-bottom:5px;letter-spacing:-0.01em;}
 .note-card p{font-size:12px;line-height:1.7;color:#575B66;}
+
+/* 2. 해결 방법 상단 — 미니 네이버 검색바 (2026-12-21) */
+.search-demo{
+  margin:0 0 13px;padding:14px 14px 13px;
+  background:var(--green-tint);border:1px solid var(--green-line);border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.search-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;}
+.search-tag{font-size:10px;font-weight:800;letter-spacing:0.05em;color:var(--green);}
+.search-env{font-size:10px;font-weight:700;color:#57756A;letter-spacing:-0.01em;}
+.search-bar{
+  display:flex;align-items:center;gap:8px;
+  background:#FFFFFF;border:1.5px solid var(--green);border-radius:100px;
+  padding:8px 9px 8px 14px;box-shadow:0 2px 0 rgba(20,83,61,0.10);
+}
+.search-bar .mag{flex:0 0 17px;width:17px;height:17px;stroke:var(--green);fill:none;stroke-width:2.1;stroke-linecap:round;}
+.search-bar .q{font-size:14.5px;font-weight:700;letter-spacing:-0.01em;color:var(--ink);line-height:1.5;white-space:nowrap;}
+.search-bar .caret{flex:0 0 1.5px;width:1.5px;height:16px;background:var(--green);opacity:.55;}
+.search-bar .btn{
+  flex:0 0 auto;margin-left:auto;background:var(--green);color:#FFFFFF;
+  font-size:11px;font-weight:800;letter-spacing:-0.01em;line-height:1.4;
+  border-radius:100px;padding:5px 12px 5px 13px;
+}
+.result-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.result-chip{
+  display:inline-flex;align-items:center;gap:5px;
+  background:#FFFFFF;border:1px solid var(--green-line);border-radius:100px;
+  padding:4px 11px 4px 9px;font-size:11px;font-weight:700;line-height:1.5;
+  color:var(--green);letter-spacing:-0.01em;
+}
+.result-chip::before{content:'';flex:0 0 5px;width:5px;height:5px;border-radius:50%;background:var(--green);}
+.search-extra{margin-top:9px;font-size:10.5px;line-height:1.55;color:#3F5A4F;letter-spacing:-0.005em;}
+.search-extra b{color:var(--green);font-weight:800;}
+.solve-note{margin:0 0 14px;font-size:12px;line-height:1.68;color:var(--body);letter-spacing:-0.01em;}
+.solve-note b{color:var(--ink);font-weight:700;}
 
 /* 3단계 — 단계별 흰 카드 */
 .steps{margin-top:4px;display:flex;flex-direction:column;gap:10px;}
@@ -587,6 +634,11 @@ footer b{color:#9DA1AE;font-weight:600;}
   .pains{padding:2px 14px;}
   .fran{padding:2px 14px;}
   .step{padding:15px 13px;}
+  .hero .key-msg{font-size:13.5px;line-height:1.56;padding:11px 12px 11px 10px;gap:7px;}
+  .hero .key-msg .mag{flex-basis:16px;width:16px;height:16px;margin-top:2px;}
+  .search-demo{padding:12px 12px 11px;}
+  .result-chips{display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+  .result-chip{justify-content:center;}
 }
 @media (max-width:430px){
   .brandbar{padding:12px 18px;gap:10px;}
@@ -615,6 +667,7 @@ footer b{color:#9DA1AE;font-weight:600;}
 <div class="hero">
   <span class="eyebrow">국가공인 경영지도사가 만든 소상공인 마케팅 대행</span>
   <h1>직접 하자니 시간이 없고,<br>업체에 맡기자니 <span class="ul">월 50만 원 이상?!</span></h1>
+  <p class="key-msg"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>네이버에 ‘지역 + 업종’을 검색하면,<br>내 매장이 <span class="hl">뜨는 글과 정보</span>가 늘어나도록 세팅합니다.</span></p>
   <p class="sub">장사하기도 바쁜데 마케팅까지 혼자 감당하실 건가요?<br>블로그 · 플레이스 · 당근 · 인스타, 비싼 돈 내지 말고 <strong>월 15만 원</strong>부터 시작하세요.</p>
   <div class="stats">
     <div><b>15만원~</b><span>월 이용료<br>(프로모션가)</span></div>
@@ -657,9 +710,29 @@ footer b{color:#9DA1AE;font-weight:600;}
 <section>
   <div class="sec-head">
     <span class="sec-no">2. 똑딱 마케팅의 해결 방법</span>
-    <h2>4곳을 한 곳에서, 그러나<br>같은 내용이라도 4군데 똑같이 올리지 않습니다.</h2>
-    <p class="lead">채널마다 손님이 찾는 방식이 다릅니다. 블로그는 검색으로, 당근은 동네로, 인스타는 사진으로. <b>같은 소재를 채널에 맞게 다시 씁니다.</b> 글만 올리는 게 아니라, <b>채널별 전담 담당자가 세팅까지 직접 맡습니다.</b></p>
+    <h2>검색하면,<br>내 매장이 뜨게.</h2>
+    <p class="lead">네이버에 <b>‘지역 + 업종’</b>을 검색했을 때 내 매장이 뜨는 글과 정보가 쌓이도록 <b>4대 채널을 함께 세팅하고 운영합니다.</b></p>
   </div>
+  <div class="search-demo">
+    <div class="search-top">
+      <span class="search-tag">네이버 검색 예시</span>
+      <span class="search-env">지역 + 업종</span>
+    </div>
+    <div class="search-bar">
+      <svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span class="q">OO시 필라테스</span>
+      <span class="caret" aria-hidden="true"></span>
+      <span class="btn">검색</span>
+    </div>
+    <div class="result-chips">
+      <span class="result-chip">블로그 글</span>
+      <span class="result-chip">플레이스 정보</span>
+      <span class="result-chip">당근 소식</span>
+      <span class="result-chip">인스타</span>
+    </div>
+    <p class="search-extra">3개월 약정 시 <b>네이버 톡톡 · 카페 · 원페이지 홈피</b>까지 추가 세팅</p>
+  </div>
+  <p class="solve-note">같은 소재라도 4군데 똑같이 올리지 않고, 채널마다 맞게 다시 씁니다. <b>채널별 전담 담당자가 세팅까지 직접 맡습니다.</b></p>
   <div class="channels">
     <div class="ch">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
